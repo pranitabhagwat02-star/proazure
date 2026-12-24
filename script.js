@@ -63,3 +63,10 @@ function previousImage() {
 showImage();
 
 setInterval(nextImage, 3000);
+
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
