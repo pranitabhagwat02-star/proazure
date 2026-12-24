@@ -1,82 +1,82 @@
-/* Website Background */
+/* =========================
+   WEBSITE BACKGROUND
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #fff8f0;
+    background-color: #F7F1E8;
+    color: #49352C;
 }
 
-/* Header */
+/* =========================
+   HEADER
+========================= */
 
 header {
-    background-color: chocolate;
-    color: white;
+    background-color: #8B5E4A;
+    color: #FFF5E9;
     text-align: center;
     padding: 25px;
 }
 
-/* Navigation */
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 5px;
+}
+
+header p {
+    font-size: 16px;
+    margin: 8px;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
 
 nav {
-    background-color: #333;
+    background-color: #35251F;
     text-align: center;
-    padding: 15px;
+    padding: 18px;
 }
 
 nav a {
-    color: white;
+    color: #FFF5E9;
     text-decoration: none;
     margin: 15px;
-}
-
-/* Sections */
-
-section {
-    padding: 25px;
-    text-align: center;
-}
-
-/* Food Gallery */
-
-.food-gallery {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-}
-
-.food-gallery div {
-    background-color: white;
-    padding: 15px;
-    border-radius: 15px;
-    width: 200px;
-    box-shadow: 0 4px 10px lightgray;
-}
-
-.food-gallery img {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.food-gallery div:hover {
-    transform: scale(1.05);
+    font-weight: bold;
     transition: 0.3s;
 }
 
-/* Text Marquee */
+nav a:hover {
+    color: #E8C5A5;
+}
+
+/* =========================
+   MOVING TEXT
+========================= */
 
 .marquee {
-    background-color: #f39c12;
-    color: white;
+    background-color: #E8C5A5;
+    color: #49352C;
     overflow: hidden;
     white-space: nowrap;
+    padding: 5px;
 }
 
 .marquee p {
     display: inline-block;
     animation: moveText 10s linear infinite;
+    font-weight: bold;
 }
 
 @keyframes moveText {
@@ -89,7 +89,101 @@ section {
     }
 }
 
-/* Image Marquee */
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+section {
+    padding: 25px;
+    text-align: center;
+}
+
+section h2 {
+    color: #704A38;
+    font-family: Georgia, serif;
+}
+
+/* =========================
+   BACKGROUND VIDEO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    background-color: #35251F;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(53, 37, 31, 0.70);
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 245, 233, 0.5);
+}
+
+.hero-content h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #FFF5E9;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #F7E5D2;
+}
+
+.hero-content button {
+    background-color: #C28E65;
+    color: #35251F;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-content button:hover {
+    background-color: #E8C5A5;
+    transform: scale(1.05);
+}
+
+/* =========================
+   FOOD CATEGORIES
+========================= */
+
+.food-list {
+    display: table;
+    margin: 0 auto;
+    padding-left: 0;
+    list-style-position: inside;
+    text-align: left;
+    font-size: 18px;
+    line-height: 2;
+    color: #49352C;
+}
+
+/* =========================
+   MOVING FOOD GALLERY
+========================= */
 
 .image-marquee {
     width: 100%;
@@ -107,7 +201,13 @@ section {
     width: 200px;
     height: 150px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 15px;
+    border: 3px solid #E8C5A5;
+    transition: transform 0.3s;
+}
+
+.image-track img:hover {
+    transform: scale(1.08);
 }
 
 @keyframes moveImages {
@@ -120,13 +220,78 @@ section {
     }
 }
 
-/* Image Slider */
+/* =========================
+   CONTACT FORM
+========================= */
+
+form {
+    background-color: #FFFDF8;
+    width: 350px;
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(73, 53, 44, 0.12);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #49352C;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #D8BBA5;
+    border-radius: 8px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #C28E65;
+    box-shadow: 0 0 5px #E8C5A5;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form button {
+    background-color: #8B5E4A;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #35251F;
+}
+
+/* =========================
+   IMAGE SLIDER
+========================= */
 
 .slider {
     width: 400px;
     max-width: 90%;
     margin: 30px auto;
     text-align: center;
+    background-color: #FFFDF8;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(73, 53, 44, 0.12);
 }
 
 .slider img {
@@ -137,94 +302,65 @@ section {
 }
 
 .slider-buttons button {
-    background-color: chocolate;
+    background-color: #8B5E4A;
     color: white;
     border: none;
-    padding: 12px 20px;
+    padding: 12px 22px;
     margin: 10px;
     font-size: 16px;
     cursor: pointer;
-    border-radius: 5px;
+    border-radius: 25px;
+    transition: 0.3s;
 }
 
 .slider-buttons button:hover {
-    background-color: #a0522d;
+    background-color: #35251F;
 }
 
-/* Food Categories List */
+/* =========================
+   FOOTER
+========================= */
 
-.food-list {
-    display: table;
-    margin: 0 auto;
-    padding-left: 0;
-    list-style-position: inside;
-    text-align: left;
-    font-size: 18px;
-    line-height: 2;
-    color: #663300;
-}
-
-/* Contact Form */
-
-form {
-    background-color: white;
-    width: 350px;
-    max-width: 90%;
-    margin: 20px auto;
+footer {
+    background-color: #35251F;
+    color: #FFF5E9;
+    text-align: center;
     padding: 25px;
-    border-radius: 15px;
-    box-shadow: 0 4px 10px lightgray;
-    text-align: left;
+    margin-top: 30px;
 }
 
-form label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+footer p {
+    margin: 8px;
 }
 
-form input,
-form textarea {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
-}
+/* =========================
+   GENERAL BUTTONS
+========================= */
 
-form textarea {
-    height: 100px;
-}
-
-form button {
-    background-color: chocolate;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    border-radius: 5px;
+button {
     cursor: pointer;
 }
 
-form button:hover {
-    background-color: #a0522d;
+button:hover {
+    opacity: 0.9;
 }
 
-/* Footer */
-
-footer {
-    background-color: #333;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
-}
-/* Responsive Design */
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
 
 @media screen and (max-width: 600px) {
 
     header {
         padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        padding: 12px;
     }
 
     nav a {
@@ -234,6 +370,23 @@ footer {
 
     section {
         padding: 15px;
+    }
+
+    .hero {
+        height: 350px;
+    }
+
+    .hero-content {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
     }
 
     .slider {
@@ -248,26 +401,4 @@ footer {
     .food-list {
         font-size: 16px;
     }
-
-}
-
-/* Image Hover Effect */
-
-.image-track img {
-    transition: transform 0.3s;
-}
-
-.image-track img:hover {
-    transform: scale(1.1);
-    cursor: pointer;
-}
-
-/* Back to Top Button */
-
-button {
-    cursor: pointer;
-}
-
-button:hover {
-    opacity: 0.8;
 }

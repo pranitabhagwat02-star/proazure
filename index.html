@@ -1,137 +1,184 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>food Gallary</title>
-    <link rel="stylesheet" href="style.css">
 
+    <title>Food Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
+    <!-- Header -->
     <header>
-    <h1>Food Gallery 🍕</h1>
-    <p>Delicious Food, Happy Life!</p>
+        <h1>Food Gallery 🍕</h1>
+        <p>Delicious Food, Happy Life!</p>
     </header>
 
+    <!-- Moving Text -->
     <div class="marquee">
-    <p>🍕 Welcome to Food Gallery! Enjoy Delicious Food! 🍔</p>
-</div>
-<nav>
-   <a href="#home">Home</a>
-   <a href="#about">About</a>
-   <a href="#gallery">Gallery</a>
-   <a href="#contact">Contact</a>
-</nav>
-    <section id="home">
-        <h2>Welcome Food Lovers!</h2>
-        <p>Explore delicious Food Frome around the world</p>
+        <p>🍕 Welcome to Food Gallery! Enjoy Delicious Food! 🍔</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section with Background Video -->
+    <section id="home" class="hero">
+
+<video autoplay muted loop playsinline controls class="bg-video">
+    <source src="videos/background.mp4" type="video/mp4">
+</video>
+
+        <div class="hero-content">
+            <h2>Welcome Food Lovers!</h2>
+            <p>Explore Delicious Food From Around the World</p>
+
+            <a href="#gallery">
+                <button type="button">Explore More</button>
+            </a>
+        </div>
+
     </section>
 
+    <!-- About Section -->
     <section id="about">
+
         <h2>About Our Food Gallery</h2>
 
         <p>
-            Welcome to our food Gallery!
-            Discover delicious food,tasty recipes
-            and beautiful food collcetions
+            Welcome to our Food Gallery!
+            Discover delicious food, tasty recipes
+            and beautiful food collections.
         </p>
+
     </section>
 
+    <!-- Gallery Section -->
     <section id="gallery">
-        <h2>Our Food Categories</h2>
-         <ul class="food-list">
-    <li>🍕 Pizza</li>
-    <li>🍔 Burger</li>
-    <li>🍝 Pasta</li>
-    <li>🎂 Cake</li>
-    <li>🍦 Ice Cream</li>
-    <li>🥪 Sandwich</li>
-    <li>🥟 Momos</li>
-    <li>☕ Coffee</li>
-    </ul>
 
-    <h2>Moving Food Gallery 🍔</h2>
+        <h2>Our Food Categories</h2>
+
+        <ul class="food-list">
+            <li>🍕 Pizza</li>
+            <li>🍔 Burger</li>
+            <li>🍝 Pasta</li>
+            <li>🎂 Cake</li>
+            <li>🍦 Ice Cream</li>
+            <li>🥪 Sandwich</li>
+            <li>🥟 Momos</li>
+            <li>☕ Coffee</li>
+            <li>🍟 French Fries</li>
+            <li>🍗 Biryani</li>
+            <li>🥖 Garlic Bread</li>
+            <li>🌮 Nachos</li>
+            <li>🥞 Waffles</li>
+            <li>🥣 Pani Puri</li>
+        </ul>
+
+        <!-- Moving Food Gallery -->
+        <h2>Moving Food Gallery 🍔</h2>
 
         <div class="image-marquee">
 
             <div class="image-track">
 
-        <img src="images/burger.jpg" alt="Burger">
-
-        <img src="images/cake.jpg" alt="Cake">
-
-        <img src="images/icecream.jpg" alt="Ice Cream">
-
-        <img src="images/pasta.jpg" alt="Pasta">
-
-        <img src="images/pizza.jpg" alt="Pizza">
-
-        <img src="images/sandwich.jpg" alt="Sandwich">
-
-        <img src="images/momos.jpg" alt="Momos">
-
-        <img src="images/cofee.jpg" alt="Coffee">
+                <img src="images/burger.jpg" alt="Burger">
+                <img src="images/cake.jpg" alt="Cake">
+                <img src="images/icecream.jpg" alt="Ice Cream">
+                <img src="images/pasta.jpg" alt="Pasta">
+                <img src="images/pizza.jpg" alt="Pizza">
+                <img src="images/sandwich.jpg" alt="Sandwich">
+                <img src="images/momos.jpg" alt="Momos">
+                <img src="images/cofee.jpg" alt="Coffee">
+                <img src="images/biryani.jpg" alt="Biryani">
+                <img src="images/french_fries.jpg" alt="Fries">
+                <img src="images/garlic_bread.jpg" alt="Bread">
+                <img src="images/nachos.jpg" alt="Nachos">
+                <img src="images/panipuri.jpg" alt="Puris">
+                <img src="images/waffles.jpg" alt="waffles">
 
             </div>
+
         </div>
 
     </section>
 
+    <!-- Contact Section -->
     <section id="contact">
 
-    <h2>Contact Us 📩</h2>
+        <h2>Contact Us 📩</h2>
 
-    <p>Have questions? We would love to hear from you!</p>
+        <p>Have questions? We would love to hear from you!</p>
 
-    <form>
+        <form>
 
-        <label>Your Name:</label>
-        <input type="text" placeholder="Enter your name">
+            <label>Your Name:</label>
+            <input type="text" placeholder="Enter your name" required>
 
-        <br><br>
+            <br><br>
 
-        <label>Your Email:</label>
-        <input type="email" placeholder="Enter your email">
+            <label>Your Email:</label>
+            <input type="email" placeholder="Enter your email" required>
 
-        <br><br>
+            <br><br>
 
-        <label>Subject:</label>
-        <input type="text" placeholder="Enter subject">
+            <label>Subject:</label>
+            <input type="text" placeholder="Enter subject">
 
-        <br><br>
+            <br><br>
 
-        <label>Your Message:</label>
-        <textarea placeholder="Write your message"></textarea>
+            <label>Your Message:</label>
+            <textarea placeholder="Write your message" required></textarea>
 
-        <br><br>
+            <br><br>
 
-        <button type="submit">Send Message</button>
+            <button type="submit">Send Message</button>
 
-    </form>
+        </form>
 
-</section>
-<div class="slider">
+    </section>
 
-    <h2>Our Special Food Slider 🍕</h2>
+    <!-- Food Image Slider -->
+    <div class="slider">
 
-    <img id="slider-image" src="images/pizza.jpg" alt="Food">
+        <h2>Our Special Food Slider 🍕</h2>
 
-    <div class="slider-buttons">
-        <button onclick="previousImage()">Previous</button>
-        <button onclick="nextImage()">Next</button>
+        <img id="slider-image" src="images/pizza.jpg" alt="Food">
+
+        <div class="slider-buttons">
+
+            <button onclick="previousImage()">Previous</button>
+            <button onclick="nextImage()">Next</button>
+
+        </div>
+
     </div>
 
-</div>
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
 
-<script src="script.js"></script>
-<footer>
-    <h3>Food Gallery 🍕</h3>
-    <p>Delicious Food, Happy Life!</p>
-    <p>Follow us on Instagram | Facebook</p>
-    <p>© 2026 Food Gallery. All Rights Reserved.</p>
-</footer>
+    <!-- Footer -->
+    <footer>
 
-   
+        <h3>Food Gallery 🍕</h3>
+
+        <p>Delicious Food, Happy Life!</p>
+
+        <p>Follow us on Instagram | Facebook</p>
+
+        <p>© 2026 Food Gallery. All Rights Reserved.</p>
+
+    </footer>
+
 </body>
 </html>
