@@ -318,6 +318,80 @@ form button:hover {
 }
 
 /* =========================
+   FAQ SECTION
+========================= */
+
+#faq {
+    background-color: #F7F1E8;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#faq h2 {
+    color: #704A38;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.faq-box {
+    background-color: #FFFDF8;
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(73, 53, 44, 0.12);
+    transition: 0.3s ease;
+}
+
+.faq-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(73, 53, 44, 0.2);
+}
+
+.faq-box summary {
+    color: #8B5E4A;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-box summary:hover {
+    color: #C28E65;
+}
+
+.faq-box p {
+    color: #49352C;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* =========================
+   BACK TO TOP BUTTON
+========================= */
+
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #8B5E4A;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    z-index: 100;
+    transition: 0.3s;
+}
+
+#topBtn:hover {
+    background-color: #C28E65;
+}
+
+/* =========================
    FOOTER
 ========================= */
 
@@ -401,104 +475,16 @@ button:hover {
     .food-list {
         font-size: 16px;
     }
-}
 
-/* FAQ Section */
-#faq {
-    background-color: #F7F1E8;
-    padding: 40px 20px;
-    text-align: center;
-}
+    #faq h2 {
+        font-size: 25px;
+    }
 
-#faq h2 {
-    color: #8B5E4A;
-    font-size: 30px;
-    margin-bottom: 25px;
-}
+    .faq-box {
+        padding: 16px;
+    }
 
-.faq-box {
-    background-color: #ffffff;
-    max-width: 800px;
-    margin: 15px auto;
-    padding: 18px;
-    border-radius: 12px;
-    text-align: left;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-.faq-box h3 {
-    color: #8B5E4A;
-    margin-bottom: 10px;
-}
-
-.faq-box p {
-    color: #49352C;
-    line-height: 1.6;
-}
-
-/* FAQ Section */
-#faq {
-    background-color: #F7F1E8;
-    padding: 40px 20px;
-    text-align: center;
-}
-
-#faq h2 {
-    color: #8B5E4A;
-    font-size: 30px;
-    margin-bottom: 25px;
-}
-
-.faq-box {
-    background-color: white;
-    max-width: 800px;
-    margin: 15px auto;
-    padding: 18px;
-    border-radius: 12px;
-    text-align: left;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-.faq-box summary {
-    color: #8B5E4A;
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.faq-box p {
-    color: #49352C;
-    line-height: 1.6;
-    margin-top: 12px;
-}
-
-/* FAQ Hover Effect */
-.faq-box {
-    transition: 0.3s ease;
-}
-
-.faq-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
-}
-
-.faq-box summary:hover {
-    color: #C28E65;
-}
-/* Back to Top Button */
-#topBtn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background-color: #8B5E4A;
-    color: white;
-    border: none;
-    padding: 12px 18px;
-    border-radius: 25px;
-    cursor: pointer;
-    font-size: 15px;
-}
-
-#topBtn:hover {
-    background-color: #C28E65;
+    .faq-box summary {
+        font-size: 16px;
+    }
 }
