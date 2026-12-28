@@ -488,3 +488,209 @@ button:hover {
         font-size: 16px;
     }
 }
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+
+    background-color: white;
+    border: 2px solid #E8C5A5;
+    border-radius: 20px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #8B5E4A;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    color: #49352C;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #E8C5A5;
+}
+
+/* MISSION AND VISION */
+
+.mission-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.mission-section h2 {
+    color: #8B5E4A;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.mission-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.mission-card {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #E8C5A5;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(73, 53, 44, 0.2);
+}
+
+.mission-card h3 {
+    color: #8B5E4A;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #49352C;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        flex-direction: column;
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .about-image img {
+        height: 220px;
+    }
+
+    .mission-container {
+        flex-direction: column;
+    }
+
+}
+/* GALLERY PAGE */
+
+.gallery-page {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.gallery-page h2 {
+    color: #8B5E4A;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.gallery-page p {
+    color: #49352C;
+    font-size: 18px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+
+.food-card {
+    background-color: white;
+    border: 2px solid #E8C5A5;
+    border-radius: 12px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-card h3 {
+    color: #8B5E4A;
+    font-size: 22px;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/* CONTACT PAGE */
+
+.contact-section {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border: 2px solid #E8C5A5;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #8B5E4A;
+    font-size: 32px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #C28E65;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact-section textarea {
+    height: 120px;
+}
+
+.contact-section button {
+    background: #C28E65;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
