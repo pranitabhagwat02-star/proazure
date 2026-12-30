@@ -1,50 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Contact - Food Gallery</title>
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Food Gallery</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
+    <!-- Header -->
+    <header class="main-header">
         <h1>Food Gallery 🍕</h1>
         <p>Delicious Food, Happy Life!</p>
     </header>
 
-    <nav>
+    <!-- Navigation -->
+    <nav class="navbar">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="gallery.html">Gallery</a>
         <a href="contact.html">Contact</a>
     </nav>
 
+    <!-- Contact Section -->
     <section class="contact-section">
 
         <h2>Contact Us</h2>
 
         <p>We would love to hear from you!</p>
 
-        <form>
-            <input type="text" placeholder="Enter Your Name" required>
+        <!-- Contact Form -->
+        <form class="contact-form">
 
-            <input type="email" placeholder="Enter Your Email" required>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Name"
+                required>
 
-            <textarea placeholder="Write Your Message" required></textarea>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Your Email"
+                required>
 
-            <button type="submit">Send Message</button>
+            <textarea
+                id="message"
+                placeholder="Write Your Message"
+                required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
         </form>
 
     </section>
 
-    <footer>
+    <!-- Footer -->
+    <footer class="main-footer">
+
         <p>© 2026 Food Gallery | All Rights Reserved</p>
+
     </footer>
 
 </body>
+
 </html>

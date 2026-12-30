@@ -1,260 +1,337 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Gallery | Delicious Food</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Food Gallery</title>
-<link rel="stylesheet" href="style.css">
-</head>
-\<body>
 
+<body>
 
-<!-- Header - 1. Fade In Animation -->
-<header>
-    <h1 class="fade-in">Food Gallery 🍕</h1>
-    <p>Delicious Food, Happy Life!</p>
-</header>
+    <!-- Header -->
+    <header class="main-header">
 
-<!-- Moving Text -->
-<div class="marquee">
-    <p>🍕 Welcome to Food Gallery! Enjoy Delicious Food! 🍔</p>
-</div>
+        <h1 class="fade-in">Food Gallery 🍕</h1>
 
-<!-- Navigation Bar -->
-<nav>
+        <p>Delicious Food, Happy Life!</p>
 
-    <a href="home.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="gallery.html">Gallery</a>
-    <a href="contact.html">Contact</a>
+    </header>
 
-</nav>
+    <!-- Moving Text -->
+    <div class="marquee">
 
-<!-- Home Section - 2. Slide Up Animation -->
-<section id="home" class="hero slide-up">
+        <p>🍕 Welcome to Food Gallery! Enjoy Delicious Food! 🍔</p>
 
-    <video autoplay muted loop playsinline controls class="bg-video">
-        <source src="videos/background.mp4" type="video/mp4">
-    </video>
+    </div>
 
-    <div class="hero-content">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
 
-        <!-- 4. Slide Right Animation -->
-        <div class="slide-right">
+        <a href="index.html">Home</a>
 
-            <h2>Welcome Food Lovers!</h2>
+        <a href="about.html">About</a>
 
-            <p>Explore Delicious Food From Around the World</p>
+        <a href="gallery.html">Gallery</a>
+
+        <a href="#faq">FAQ</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero slide-up">
+
+        <video autoplay muted loop playsinline class="bg-video">
+
+            <source src="videos/background.mp4" type="video/mp4">
+
+        </video>
+
+        <div class="hero-content">
+
+            <div class="slide-right">
+
+                <h2>Welcome Food Lovers! 🍕</h2>
+
+                <p>Explore Delicious Food From Around the World</p>
+
+            </div>
+
+            <a href="#gallery" class="btn">Explore More</a>
 
         </div>
 
-        <!-- 8. Button Hover Effect -->
-        <a href="#gallery">
-            <button type="button" class="btn">Explore More</button>
-        </a>
+    </section>
 
-    </div>
+    <!-- About Section -->
+    <section id="about" class="about-section slide-right">
 
-</section>
+        <h2>About Our Food Gallery</h2>
 
-<!-- About Section - 4. Slide Right Animation -->
-<section id="about" class="slide-right">
+        <p>
+            Welcome to our Food Gallery!
 
-    <h2>About Our Food Gallery</h2>
+            Discover delicious food, tasty recipes
+            and beautiful food collections.
 
-    <p>
-        Welcome to our Food Gallery!
-        Discover delicious food, tasty recipes
-        and beautiful food collections.
-    </p>
+            Explore different food categories
+            and enjoy the world of delicious food.
+        </p>
 
-</section>
+    </section>
 
-<!-- Gallery Section -->
-<section id="gallery">
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
 
-    <!-- 5. Zoom In Animation -->
-    <h2 class="zoom-in">Our Food Categories</h2>
+        <h2 class="zoom-in">Our Food Categories 🍔</h2>
 
-    <ul class="food-list">
-        <li>🍕 Pizza</li>
-        <li>🍔 Burger</li>
-        <li>🍝 Pasta</li>
-        <li>🎂 Cake</li>
-        <li>🍦 Ice Cream</li>
-        <li>🥪 Sandwich</li>
-        <li>🥟 Momos</li>
-        <li>☕ Coffee</li>
-        <li>🍟 French Fries</li>
-        <li>🥖 Garlic Bread</li>
-        <li>🌮 Nachos</li>
-        <li>🥞 Waffles</li>
-        <li>🍩 Donuts</li>
-        <li>🧋 Cold Coffee</li>
-        <li>🍜 Noodles</li>
-    </ul>
+        <!-- Food Categories -->
+        <ul class="food-list">
 
-    <!-- Moving Food Gallery -->
-    <h2>Moving Food Gallery 🍔</h2>
+            <li>🍕 Pizza</li>
+            <li>🍔 Burger</li>
+            <li>🍝 Pasta</li>
+            <li>🎂 Cake</li>
+            <li>🍦 Ice Cream</li>
+            <li>🥪 Sandwich</li>
+            <li>🥟 Momos</li>
+            <li>☕ Coffee</li>
+            <li>🍟 French Fries</li>
+            <li>🥖 Garlic Bread</li>
+            <li>🌮 Nachos</li>
+            <li>🥞 Waffles</li>
+            <li>🍩 Donuts</li>
+            <li>🧋 Cold Coffee</li>
+            <li>🍜 Noodles</li>
 
-    <div class="image-marquee">
+        </ul>
 
-        <div class="image-track">
+        <!-- Moving Food Gallery -->
+        <h2>Moving Food Gallery 🍕</h2>
 
-            <img src="images/burger.jpg" alt="Burger">
-            <img src="images/cake.jpg" alt="Cake">
-            <img src="images/icecream.jpg" alt="Ice Cream">
-            <img src="images/pasta.jpg" alt="Pasta">
-            <img src="images/pizza.jpg" alt="Pizza">
-            <img src="images/sandwich.jpg" alt="Sandwich">
-            <img src="images/momos.jpg" alt="Momos">
-            <img src="images/cofee.jpg" alt="Coffee">
-            <img src="images/french_fries.jpg" alt="Fries">
-            <img src="images/garlic_bread.jpg" alt="Bread">
-            <img src="images/nachos.jpg" alt="Nachos">
-            <img src="images/donuts.webp" alt="Donuts">
-            <img src="images/waffles.jpg" alt="Waffles">
-            <img src="images/noodles.webp" alt="Noodles">
+        <div class="image-marquee">
+
+            <div class="image-track">
+
+                <img src="images/burger.jpg" alt="Burger">
+
+                <img src="images/cake.jpg" alt="Cake">
+
+                <img src="images/icecream.jpg" alt="Ice Cream">
+
+                <img src="images/pasta.jpg" alt="Pasta">
+
+                <img src="images/pizza.jpg" alt="Pizza">
+
+                <img src="images/sandwich.jpg" alt="Sandwich">
+
+                <img src="images/momos.jpg" alt="Momos">
+
+                <img src="images/cofee.jpg" alt="Coffee">
+
+                <img src="images/french_fries.jpg" alt="French Fries">
+
+                <img src="images/garlic_bread.jpg" alt="Garlic Bread">
+
+                <img src="images/nachos.jpg" alt="Nachos">
+
+                <img src="images/donuts.webp" alt="Donuts">
+
+                <img src="images/waffles.jpg" alt="Waffles">
+
+                <img src="images/noodles.webp" alt="Noodles">
+
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
 
-<!-- FAQ Section - 7. Card Hover Effect -->
-<section id="faq">
+        <h2>Frequently Asked Questions ❓</h2>
 
-    <h2>Frequently Asked Questions ❓</h2>
+        <div class="faq-container">
 
-    <div class="faq-box food-card">
+            <div class="faq-box food-card">
 
-        <details>
-            <summary>1. What is Food Gallery?</summary>
+                <details>
 
-            <p>Food Gallery is a website where you can explore delicious foods.</p>
-        </details>
+                    <summary>1. What is Food Gallery?</summary>
 
-    </div>
+                    <p>
+                        Food Gallery is a website where you can
+                        explore delicious foods.
+                    </p>
 
-    <div class="faq-box food-card">
+                </details>
 
-        <details>
-            <summary>2. What food categories are available?</summary>
+            </div>
 
-            <p>We have Pizza, Burger, Pasta, Cake, Momos and many more.</p>
-        </details>
+            <div class="faq-box food-card">
 
-    </div>
+                <details>
 
-    <div class="faq-box food-card">
+                    <summary>2. What food categories are available?</summary>
 
-        <details>
-            <summary>3. Can I view food images?</summary>
+                    <p>
+                        We have Pizza, Burger, Pasta, Cake,
+                        Momos and many more.
+                    </p>
 
-            <p>Yes! You can explore different food images in our gallery.</p>
-        </details>
+                </details>
 
-    </div>
+            </div>
 
-    <div class="faq-box food-card">
+            <div class="faq-box food-card">
 
-        <details>
-            <summary>4. How can I contact Food Gallery?</summary>
+                <details>
 
-            <p>You can contact us through our Contact Us form.</p>
-        </details>
+                    <summary>3. Can I view food images?</summary>
 
-    </div>
+                    <p>
+                        Yes! You can explore different
+                        food images in our gallery.
+                    </p>
 
-</section>
+                </details>
 
-<!-- Contact Section -->
-<section id="contact">
+            </div>
 
-    <h2>Contact Us 📩</h2>
+            <div class="faq-box food-card">
 
-    <p>Have questions? We would love to hear from you!</p>
+                <details>
 
-    <form>
+                    <summary>4. How can I contact Food Gallery?</summary>
 
-        <label>Your Name:</label>
-        <input type="text" placeholder="Enter your name" required>
+                    <p>
+                        You can contact us through
+                        our Contact Us form.
+                    </p>
 
-        <br><br>
+                </details>
 
-        <label>Your Email:</label>
-        <input type="email" placeholder="Enter your email" required>
+            </div>
 
-        <br><br>
+        </div>
 
-        <label>Subject:</label>
-        <input type="text" placeholder="Enter subject">
+    </section>
 
-        <br><br>
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
 
-        <label>Your Message:</label>
-        <textarea placeholder="Write your message" required></textarea>
+        <h2>Contact Us 📩</h2>
 
-        <br><br>
+        <p>Have questions? We would love to hear from you!</p>
 
-        <!-- 8. Button Hover Effect -->
-        <button type="submit" class="btn">Send Message</button>
+        <form class="contact-form">
 
-    </form>
+            <label for="name">Your Name:</label>
 
-</section>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
 
-<!-- Food Image Slider -->
-<div class="slider">
+            <label for="email">Your Email:</label>
 
-    <h2>Our Special Food Slider 🍕</h2>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
 
-    <!-- 3. Slide Left + 9. Image Zoom Hover -->
-    <div class="image-container slide-left">
+            <label for="subject">Subject:</label>
 
-        <img id="slider-image" src="images/pizza.jpg" alt="Food">
+            <input
+                type="text"
+                id="subject"
+                placeholder="Enter subject"
+            >
 
-    </div>
+            <label for="message">Your Message:</label>
 
-    <div class="slider-buttons">
+            <textarea
+                id="message"
+                placeholder="Write your message"
+                required
+            ></textarea>
 
-        <button class="btn" onclick="previousImage()">Previous</button>
+            <button type="submit" class="btn">
+                Send Message
+            </button>
 
-        <button class="btn" onclick="nextImage()">Next</button>
+        </form>
 
-    </div>
+    </section>
 
-</div>
+    <!-- Food Image Slider -->
+    <section class="slider">
 
-<!-- JavaScript File -->
-<script src="script.js"></script>
+        <h2>Our Special Food Slider 🍕</h2>
 
-<!-- Footer -->
-<footer>
+        <div class="image-container slide-left">
 
-    <h3>Food Gallery 🍕</h3>
+            <img
+                id="slider-image"
+                src="images/pizza.jpg"
+                alt="Special Food"
+            >
 
-    <p>Delicious Food, Happy Life!</p>
+        </div>
 
-    <p>Follow us on Instagram | Facebook</p>
+        <div class="slider-buttons">
 
-    <p>© 2026 Food Gallery. All Rights Reserved.</p>
+            <button class="btn" onclick="previousImage()">
+                Previous
+            </button>
 
-    <!-- 6. Rotate Animation -->
-    <h2 class="rotate-icon">⭐</h2>
+            <button class="btn" onclick="nextImage()">
+                Next
+            </button>
 
-    <!-- 10. Continuous Bounce Animation -->
-    <h2 class="bounce">🍕</h2>
+        </div>
 
-</footer>
+    </section>
 
-<!-- Back to Top Button -->
-<button id="topBtn" class="btn" onclick="scrollToTop()">
-    ⬆ Back to Top
-</button>
+    <!-- Footer -->
+    <footer class="main-footer">
 
+        <h3>Food Gallery 🍕</h3>
+
+        <p>Delicious Food, Happy Life!</p>
+
+        <p>Follow us on Instagram | Facebook</p>
+
+        <p>© 2026 Food Gallery. All Rights Reserved.</p>
+
+        <h2 class="rotate-icon">⭐</h2>
+
+        <h2 class="bounce">🍕</h2>
+
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+        id="topBtn"
+        class="btn"
+        onclick="scrollToTop()"
+    >
+        ⬆ Back to Top
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
+
 </html>
