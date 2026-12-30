@@ -14,12 +14,6 @@ body {
     color: #49352C;
     line-height: 1.6;
 }
-
-
-/* =================================
-   2. HEADER
-================================= */
-
 .main-header {
     background: linear-gradient(120deg, #5A3025, #A66B4F, #D69A70);
     color: #FFF5E9;
@@ -27,7 +21,6 @@ body {
     padding: 35px 20px;
     box-shadow: 0 5px 15px rgba(73, 53, 44, 0.25);
 }
-
 .main-header h1 {
     font-family: Georgia, serif;
     font-size: 42px;
@@ -38,12 +31,6 @@ body {
 .main-header p {
     font-size: 17px;
 }
-
-
-/* =================================
-   3. MOVING TEXT
-================================= */
-
 .marquee {
     background: linear-gradient(90deg, #F4C7A1, #FFE0C2, #F4C7A1);
     color: #49352C;
@@ -69,12 +56,6 @@ body {
     }
 
 }
-
-
-/* =================================
-   4. NAVIGATION BAR
-================================= */
-
 .navbar {
     background: linear-gradient(90deg, #35251F, #704A38, #35251F);
     display: flex;
@@ -106,10 +87,6 @@ body {
 }
 
 
-/* =================================
-   5. COMMON SECTIONS
-================================= */
-
 section {
     padding: 45px 25px;
     text-align: center;
@@ -121,11 +98,6 @@ section h2 {
     font-size: 30px;
     margin-bottom: 20px;
 }
-
-
-/* =================================
-   6. HOME / HERO SECTION
-================================= */
 
 .hero {
     position: relative;
@@ -154,8 +126,6 @@ section h2 {
     object-fit: cover;
     z-index: 0;
 }
-
-/* Dark gradient over video */
 
 .hero::before {
     content: "";
@@ -204,11 +174,6 @@ section h2 {
     margin: 15px 0 25px;
 }
 
-
-/* =================================
-   7. COMMON BUTTON DESIGN
-================================= */
-
 .btn {
     display: inline-block;
 
@@ -239,11 +204,6 @@ section h2 {
     box-shadow: 0 8px 18px rgba(73, 53, 44, 0.3);
 }
 
-
-/* =================================
-   8. ABOUT SECTION
-================================= */
-
 .about-section {
     background: radial-gradient(
         circle at top right,
@@ -261,12 +221,6 @@ section h2 {
     font-size: 17px;
     line-height: 1.9;
 }
-
-
-/* =================================
-   9. FOOD CATEGORIES
-================================= */
-
 .gallery-section {
     background: linear-gradient(
         135deg,
@@ -314,12 +268,6 @@ section h2 {
 
     box-shadow: 0 7px 15px rgba(73, 53, 44, 0.2);
 }
-
-
-/* =================================
-   10. MOVING FOOD GALLERY
-================================= */
-
 .image-marquee {
     width: 100%;
     overflow: hidden;
@@ -369,12 +317,6 @@ section h2 {
     }
 
 }
-
-
-/* =================================
-   11. FAQ SECTION
-================================= */
-
 .faq-section {
     background: radial-gradient(
         circle at top left,
@@ -428,11 +370,6 @@ section h2 {
     line-height: 1.7;
     margin-top: 15px;
 }
-
-
-/* =================================
-   12. CONTACT SECTION
-================================= */
 
 .contact-section {
     background: linear-gradient(
@@ -511,11 +448,6 @@ section h2 {
     width: 100%;
 }
 
-
-/* =================================
-   13. FOOD IMAGE SLIDER
-================================= */
-
 .slider {
     width: 500px;
     max-width: 90%;
@@ -555,11 +487,6 @@ section h2 {
     margin: 7px;
 }
 
-
-/* =================================
-   14. BACK TO TOP BUTTON
-================================= */
-
 #topBtn {
     position: fixed;
 
@@ -570,11 +497,6 @@ section h2 {
 
     padding: 12px 20px;
 }
-
-
-/* =================================
-   15. FOOTER
-================================= */
 
 .main-footer {
     background: linear-gradient(
@@ -601,11 +523,6 @@ section h2 {
 .main-footer p {
     margin: 10px;
 }
-
-
-/* =================================
-   16. ABOUT PAGE STYLING
-================================= */
 
 .about-hero {
     display: flex;
@@ -655,9 +572,6 @@ section h2 {
     border-radius: 15px;
     border: 3px solid #E8C5A5;
 }
-
-
-/* Mission and Vision */
 
 .mission-section {
     text-align: center;
@@ -769,14 +683,6 @@ section h2 {
     font-size: 22px;
 }
 
-
-/* =================================
-   18. CSS ANIMATIONS
-================================= */
-
-
-/* Fade In */
-
 @keyframes fadeIn {
 
     from {
@@ -793,8 +699,6 @@ section h2 {
     animation: fadeIn 2s ease;
 }
 
-
-/* Slide Up */
 
 @keyframes slideUp {
 
@@ -815,8 +719,6 @@ section h2 {
 }
 
 
-/* Slide Left */
-
 @keyframes slideLeft {
 
     from {
@@ -834,9 +736,6 @@ section h2 {
 .slide-left {
     animation: slideLeft 1.5s ease;
 }
-
-
-/* Slide Right */
 
 @keyframes slideRight {
 
@@ -857,8 +756,6 @@ section h2 {
 }
 
 
-/* Zoom In */
-
 @keyframes zoomIn {
 
     from {
@@ -877,9 +774,6 @@ section h2 {
     animation: zoomIn 2s ease;
 }
 
-
-/* Rotate */
-
 @keyframes rotate {
 
     from {
@@ -897,18 +791,11 @@ section h2 {
     animation: rotate 3s linear infinite;
 }
 
-
-/* Card Hover */
-
 .food-card:hover {
     transform: translateY(-8px);
 
     box-shadow: 0 10px 22px rgba(73, 53, 44, 0.2);
 }
-
-
-/* Image Zoom */
-
 .image-container {
     width: 100%;
     max-width: 350px;
@@ -935,9 +822,6 @@ section h2 {
     transform: scale(1.2);
 }
 
-
-/* Bounce */
-
 @keyframes bounce {
 
     0%, 100% {
@@ -954,14 +838,6 @@ section h2 {
     display: inline-block;
     animation: bounce 1s ease infinite;
 }
-
-
-/* =================================
-   19. RESPONSIVE DESIGN
-================================= */
-
-
-/* Tablet */
 
 @media screen and (max-width: 768px) {
 
@@ -1040,9 +916,6 @@ section h2 {
 
 }
 
-
-/* Mobile */
-
 @media screen and (max-width: 480px) {
 
     .main-header h1 {
@@ -1120,9 +993,6 @@ section h2 {
     }
 
 }
-
-
-/* Reduce motion for accessibility */
 
 @media (prefers-reduced-motion: reduce) {
 
