@@ -1,35 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Login - Food Gallery</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Food Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="login-container">
 
-    <h1>Welcome Back! ❤️</h1>
-    <p>Login to Food Gallery</p>
+    <div class="login-container">
 
-    <form action="#" method="get">
+        <h1>Welcome Back! ❤️</h1>
 
-        <label>Email Address</label>
-        <input type="email" placeholder="Enter your email" required><br>
+        <p>Login to Food Gallery</p>
 
-        <label>Password</label>
-        <input type="password" placeholder="Enter your password" required><br>
+        <form id="loginForm">
 
-        <button type="submit">Login</button><br>
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
 
-    </form>
+            <br><br>
 
-    <p>Don't have an account?
-        <a href="register.html">Register Here</a>
-    </p>
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter your password" required>
 
-    <a href="index.html">Back to Home</a>
+            <br><br>
 
-</div>
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="register.html">Register Here</a>
+        </p>
+
+        <a href="index.html">Back to Home</a>
+
+    </div>
+
+    <!-- JavaScript for Login -->
+    <script>
+
+
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Login Successful!");
+
+    window.location.assign("./dashboard.html");
+
+});
+
+</script>
+
+    </script>
+
 </body>
+
 </html>

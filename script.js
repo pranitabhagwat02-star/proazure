@@ -70,3 +70,41 @@ function scrollToTop() {
         behavior: "smooth"
     });
 }
+
+// Change Page Content
+
+function changePage(pageName, element) {
+
+    // Get heading element
+    let heading = document.getElementById("heading");
+
+    // Get description element
+    let description = document.getElementById("description");
+
+    // Change heading
+    heading.innerText = "Welcome to " + pageName;
+
+    // Change description
+    description.innerText = "You are now viewing the " + pageName + " section.";
+
+    // Remove active class from all links
+    let links = document.querySelectorAll(".sidebar nav a");
+
+    links.forEach(function(link) {
+        link.classList.remove("active");
+    });
+
+    // Add active class to selected link
+    element.classList.add("active");
+}
+
+
+// Sidebar Toggle
+
+function toggleSidebar() {
+
+    let sidebar = document.getElementById("sidebar");
+
+    sidebar.classList.toggle("show");
+
+}
